@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Gestor de Archivos
+GenericName=Gestor de archivos y marcadores
+Comment=Marcadores, agenda y explorador de archivos de oficina
+Exec=appGestor_de_archivos
+Icon=gestor-de-archivos
+Terminal=false
+Categories=Office;
+StartupNotify=true
+StartupWMClass=appGestor_de_archivos

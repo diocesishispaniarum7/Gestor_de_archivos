@@ -1,0 +1,15 @@
+# Compilación / distribución
+build/
+build-*/
+dist/
+
+# CMake / Qt Creator
+CMakeUserPresets.json
+CMakeLists.txt.user
+*.user
+*.autosave
+.qtcreator/
+
+# Sistema
+.DS_Store
+Thumbs.db

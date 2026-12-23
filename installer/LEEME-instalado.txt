@@ -1,0 +1,43 @@
+Gestor de Archivos
+==================
+
+Aplicación instalada en Program Files.
+
+Iniciar la aplicación
+---------------------
+- Desde el icono del escritorio.
+- Desde el menú Inicio > Oficina > Gestor de Archivos.
+- Desde Aplicaciones instaladas, buscando "Gestor de Archivos".
+
+Dónde se guardan los datos
+--------------------------
+La aplicación no usa el registro de Windows para guardar su configuración.
+Los datos se guardan en la carpeta del usuario:
+
+  %APPDATA%\Gestor de archivos\
+    gestor_datos.json   (marcadores)
+    agenda_datos.json   (agenda)
+    config.ini          (empresa, carpeta raíz de Oficina, etc.)
+
+La caché de Qt se guarda en:
+
+  %LOCALAPPDATA%\Gestor de archivos\
+
+Si vienes de una versión anterior, la primera vez se copian los datos de
+%APPDATA%\Juan Miguel Martin\Gestor de archivos a la carpeta nueva.
+
+Desinstalar
+-----------
+Abre Configuración > Aplicaciones > Aplicaciones instaladas, busca
+"Gestor de Archivos" y pulsa Desinstalar. También puedes ejecutar el
+desinstalador desde la carpeta de instalación.
+
+El desinstalador elimina el programa y los accesos directos. Pregunta si
+quieres borrar también los marcadores, la agenda, la configuración y la
+caché. En una desinstalación silenciosa se conservan los datos.
+
+Modo portable
+-------------
+Esta instalación funciona siempre en modo normal. El modo portable solo se
+activa si existe un archivo portable.txt junto al ejecutable o si se inicia
+con el argumento --portable. En una instalación normal no se activa.

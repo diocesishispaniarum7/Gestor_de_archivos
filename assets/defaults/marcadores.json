@@ -1,0 +1,37 @@
+{
+  "app": "Gestor de Archivos",
+  "version": 4,
+  "sheetsPerFile": 3,
+  "squaresPerSheet": 24,
+  "sheets": [
+    {
+      "0": {
+        "icon": "folder",
+        "url": "",
+        "label": "Documentos"
+      },
+      "1": {
+        "icon": "web",
+        "url": "https://www.example.com",
+        "label": "Ejemplo web"
+      },
+      "2": {
+        "icon": "pdf",
+        "url": "",
+        "label": "Manual (PDF)"
+      },
+      "3": {
+        "icon": "excel",
+        "url": "",
+        "label": "Hoja de cálculo"
+      },
+      "4": {
+        "icon": "word",
+        "url": "",
+        "label": "Documento"
+      }
+    },
+    {},
+    {}
+  ]
+}

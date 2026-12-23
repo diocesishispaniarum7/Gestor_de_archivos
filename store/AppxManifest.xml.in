@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Plantilla del manifiesto MSIX para la Microsoft Store.
+
+  build_msix.ps1 sustituye @IDENTITY_NAME@, @PUBLISHER@ y @VERSION@ con los
+  valores reales de Partner Center. No edites el AppxManifest.xml generado:
+  edita esta plantilla.
+-->
+<Package
+    xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+    xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+    xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
+    xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+    IgnorableNamespaces="uap uap3 rescap">
+
+  <Identity
+      Name="@IDENTITY_NAME@"
+      Publisher="@PUBLISHER@"
+      Version="@VERSION@"
+      ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>Gestor de Archivos</DisplayName>
+    <PublisherDisplayName>Juan Miguel Martin</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily
+        Name="Windows.Desktop"
+        MinVersion="10.0.17763.0"
+        MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="es-ES" />
+    <Resource Language="en-US" />
+  </Resources>
+
+  <Applications>
+    <Application
+        Id="GestorDeArchivos"
+        Executable="appGestor_de_archivos.exe"
+        EntryPoint="Windows.FullTrustApplication">
+      <!--
+        VisualGroup coloca la entrada del menú Inicio dentro de una carpeta
+        llamada «Oficina», igual que la instalación con NSIS.
+
+        MSIX no crea un icono en el escritorio de forma nativa: para eso hay
+        que usar la instalación MSI/EXE (o añadir y probar una extensión
+        desktop7 con un .lnk dentro del paquete).
+      -->
+      <uap3:VisualElements
+          DisplayName="Gestor de Archivos"
+          Description="Marcadores, agenda y explorador de archivos de oficina"
+          BackgroundColor="#1F2937"
+          Square150x150Logo="Assets\Square150x150Logo.png"
+          Square44x44Logo="Assets\Square44x44Logo.png"
+          VisualGroup="Oficina">
+        <uap:DefaultTile
+            Wide310x150Logo="Assets\Wide310x150Logo.png"
+            Square71x71Logo="Assets\Square71x71Logo.png"
+            Square310x310Logo="Assets\Square310x310Logo.png" />
+      </uap3:VisualElements>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>
